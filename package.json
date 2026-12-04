@@ -1,0 +1,42 @@
+{
+  "name": "gcc-hiring-evidence-finder",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Ask a plain-English question and see which Global Capability Centres (GCCs) have dated hiring evidence. Live dashboard, works with a Google Sheet, a CSV file or a JSON feed. No packages to install.",
+  "license": "MIT",
+  "author": "ssnsonu13-ai",
+  "homepage": "https://github.com/ssnsonu13-ai/gcc-hiring-evidence-finder#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ssnsonu13-ai/gcc-hiring-evidence-finder.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ssnsonu13-ai/gcc-hiring-evidence-finder/issues"
+  },
+  "keywords": [
+    "gcc",
+    "global-capability-centers",
+    "hiring",
+    "sales-intelligence",
+    "dashboard",
+    "real-time",
+    "server-sent-events",
+    "google-sheets",
+    "csv",
+    "zero-dependency",
+    "nodejs"
+  ],
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node check.js",
+    "test": "node check.js",
+    "connect": "node connect.js",
+    "ask": "node agent.js",
+    "seed": "node data/seed.js",
+    "add-record": "node tools/add_record.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,13 @@
+# Your own connection settings (may hold a private link or a password)
+settings.json
+.env
+
+# Made by the app at start, remade every day
+data/demo_records.json
+
+# Tools and system files
+node_modules/
+.claude/
+*.log
+.DS_Store
+Thumbs.db

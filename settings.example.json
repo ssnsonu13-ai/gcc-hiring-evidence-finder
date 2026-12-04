@@ -1,0 +1,5 @@
+{
+  "FEED_URL": "https://docs.google.com/spreadsheets/d/YOUR-SHEET-ID/edit",
+  "POLL_MS": 60000,
+  "PORT": 4173
+}
