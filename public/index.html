@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCC Hiring Evidence Finder</title>
+<meta name="description" content="Ask a plain-English question and see which Global Capability Centres have dated hiring evidence. The dashboard updates by itself.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>GCC Hiring Evidence Finder</h1>
+  </div>
+  <dl id="statusStrip" class="status" aria-live="polite"></dl>
+</header>
+<div id="alert" class="alert" role="alert" hidden></div>
+<div id="quality" class="quality" role="status" hidden></div>
+
+<main>
+  <section id="askCard" class="ask card">
+    <form id="askForm">
+      <label for="q">Ask in plain English</label>
+      <div class="askrow">
+        <input id="q" type="text" autocomplete="off" placeholder="e.g. Which Bengaluru BFSI GCCs have evidence of hiring data engineers in the past 30 days?">
+        <button type="submit">Ask</button>
+      </div>
+    </form>
+    <div id="examples" class="examples"></div>
+    <div id="fbar" class="fbar" aria-label="Filters">
+      <span id="fLead" class="lead">Filters</span>
+      <div id="fPills" class="pills"></div>
+      <span class="fhint">Click any filter to change it</span>
+      <button id="reset" type="button" class="link">Clear all</button>
+    </div>
+    <div id="clarify"></div>
+    <p id="answer" class="answer"></p>
+  </section>
+
+  <section id="kpis" class="kpis"></section>
+
+  <div class="layout">
+    <section id="resultsCard" class="card results">
+      <h2>Matching GCCs <span id="resultNote" class="muted"></span></h2>
+      <div id="results"></div>
+    </section>
+    <section id="detailCard" class="card detail">
+      <h2 id="detailTitle">Evidence</h2>
+      <div id="detail"></div>
+    </section>
+  </div>
+
+  <section class="charts">
+    <div class="card"><h2>Evidence records by week posted</h2><div id="chartWeek"></div></div>
+    <div class="card"><h2>Evidence records by city</h2><div id="chartCity"></div></div>
+    <div class="card"><h2>Evidence records by role family</h2><div id="chartRole"></div></div>
+  </section>
+  <p class="foot">Totals, charts, the table and the evidence list are all calculated from the same records with the same filter code as the agent's answer.</p>
+</main>
+<div id="toast" class="toast" hidden></div>
+<script src="/engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
