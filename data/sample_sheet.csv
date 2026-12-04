@@ -1,0 +1,9 @@
+company,city,sector,role_title,posted_date,source_url,source_name,parent_country
+Halden Bank Technology Centre,Bengaluru,BFSI,Senior Data Engineer,2026-12-01,https://example.com/jobs/1001,Company careers page,UK
+Halden Bank Technology Centre,Pune,BFSI,Cloud Platform Engineer,2026-11-24,https://example.com/jobs/1002,Company careers page,UK
+Meridian Mutual Insurance Global Hub,Hyderabad,BFSI,Data Scientist,2026-11-28,https://example.com/jobs/1003,Job board,US
+Larkfield Retail Tech Centre,Chennai,Retail & Consumer,Product Manager,2026-11-19,https://example.com/jobs/1004,Company careers page,US
+Quillon Pharma Innovation Hub,Hyderabad,Healthcare & Life Sciences,Machine Learning Engineer,2026-11-30,https://example.com/jobs/1005,Job board,Germany
+Vantor Motors Engineering Centre,Pune,Manufacturing & Automotive,Senior Backend Engineer,2026-11-12,https://example.com/jobs/1006,Company careers page,Germany
+Skerry Energy Digital Hub,Gurugram,Energy,Security Analyst,,https://example.com/jobs/1007,Job board,Norway
+Nimbus Telecom Global Centre,Noida,Telecom,DevOps Engineer,2026-12-02,https://example.com/jobs/1008,Company careers page,Sweden
